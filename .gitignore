@@ -1,0 +1,18 @@
+# WordPress
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/et-cache/
+wp-content/upgrade-temp-backup/
+error_log
+.ftpquota
+.well-known
+cgi-bin
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
